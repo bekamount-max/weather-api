@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    text-align: center;
+    background: url(/shanghai_road-trip-with-raj-py8eyAh9J3A-unsplash-scaled.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+
+
+
+
+#btn{
+background-color: orange;
+color: black;
+font-size: 20px;
+border-radius: 10px;
+}
+
+
+
+#cityname{
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+h1{
+    color: black;
+}
+
+
+#card{
+    width: 500px;
+    height: 300px;
+     margin-left: 700px;
+     border-radius: 20px;
+   background-color: aquamarine;
+    
+}
+
+
+
+.loader {
+  width: 120px;
+  height: 20px;
+  border-radius: 20px;
+  margin-left: 900px;
+  background: linear-gradient(orange 0 0) 0/0% no-repeat lightblue;
+  animation: l2 2s infinite steps(10);
+}
+@keyframes l2 {
+    100% {background-size:110%}
+}
+
+
+.hidden{
+ display: none;
+}
+
+
+.overly{
+background-color: #00000089;
+position: fixed;
+
+
+z-index: -1;
+}
+
+
+
